@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia | Premium</title>
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Barbearia | Premium">
+    <meta property="og:description" content="Estilo autêntico e cortes premium. Agende seu horário!">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=1200&h=630&auto=format&fit=crop">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#0d0d0d">
+    
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <a href="#home" class="logo">
+            <span class="gold-text">BARBE</span>ARIA
+        </a>
+        <div class="menu-icon" id="menu-icon">
+            <i class='bx bx-menu'></i>
+        </div>
+        <nav class="navbar">
+            <a href="#home" class="active">Início</a>
+            <a href="#services">Serviços</a>
+            <a href="#about">Sobre</a>
+            <a href="#gallery">Galeria</a>
+            <a href="#contact">Contato</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content hidden">
+            <h1>CORTES <span class="gold-text">PREMIUM</span></h1>
+            <p>O melhor estilo street. A vida não é perfeita, mas o seu cabelo pode ser.</p>
+            <div class="btn-group">
+                <a href="#contact" class="btn primary-btn pulse-glow">Agendar Horário <i class='bx bxl-whatsapp'></i></a>
+                <a href="#services" class="btn secondary-btn">Ver Serviços</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2 class="section-title hidden">Nossos <span class="gold-text">Serviços</span></h2>
+        <div class="services-container">
+            <div class="service-box hidden">
+                <div class="service-img">
+                    <img src="assets/service_haircut_1774482211317.png" alt="Corte de Cabelo">
+                    <div class="price-tag">R$ 40</div>
+                </div>
+                <h3>Corte Degrau (Fade)</h3>
+                <p>Corte na régua com acabamento impecável, pigmentação opcional e finalização.</p>
+                <a href="#contact" class="btn-small">Agendar</a>
+            </div>
+
+            <div class="service-box hidden">
+                <div class="service-img">
+                    <img src="assets/service_beard_1774482237361.png" alt="Barba">
+                    <div class="price-tag">R$ 30</div>
+                </div>
+                <h3>Barba Terapia</h3>
+                <p>Alinhamento, toalha quente, hidratação profunda e massagem facial.</p>
+                <a href="#contact" class="btn-small">Agendar</a>
+            </div>
+
+            <div class="service-box hidden">
+                <div class="service-img">
+                    <div class="icon-placeholder"><i class='bx bx-cut' ></i></div>
+                    <div class="price-tag gold-bg">R$ 60</div>
+                </div>
+                <h3>Combo Completo</h3>
+                <p>Corte Premium + Barba Terapia + Sobrancelha. O tratamento raiz para quem tem estilo.</p>
+                <a href="#contact" class="btn-small">Agendar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-flex">
+            <div class="about-img hidden">
+                <div class="neon-border">
+                    <img src="assets/hero_bg_1774482173766.png" alt="Sobre nós">
+                </div>
+            </div>
+            <div class="about-text hidden">
+                <h2>Mais que um corte, <span class="gold-text">um estilo de vida.</span></h2>
+                <p>Na nossa Barbearia, nós trazemos a cultura urbana para as nossas cadeiras. Nosso ambiente foi pensado para você se sentir em casa, escutar um bom som e trocar uma ideia enquanto os nossos barbeiros cuidam do seu visual com máxima precisão e qualidade técnica.</p>
+                <p>Profissionais experientes, equipamentos de primeira e atendimento único.</p>
+                <div class="stats">
+                    <div class="stat-box">
+                        <h3>+5k</h3>
+                        <p>Clientes Satisfeitos</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>5</h3>
+                        <p>Anos de Experiência</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info / Action banner -->
+    <section class="action-banner">
+        <div class="banner-content hidden">
+            <h2>Pronto para dar aquele <span class="gold-text">tapa no visual?</span></h2>
+            <p>Não perca tempo em filas. Agende agora de forma rápida e prática.</p>
+            <a href="#contact" class="btn primary-btn large-btn glow-btn">GARANTIR MEU HORÁRIO <i class='bx bxl-whatsapp'></i></a>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <h2 class="section-title hidden">Nossa <span class="gold-text">Galeria</span></h2>
+        
+        <div class="gallery-tabs hidden">
+            <button class="tab-btn active" data-target="equipe">Nossa Equipe</button>
+            <button class="tab-btn" data-target="barbearia">Nossa Barbearia</button>
+            <button class="tab-btn" data-target="trabalho">Nosso Trabalho</button>
+        </div>
+
+        <div class="gallery-content hidden">
+            <!-- Equipe -->
+            <div class="gallery-panel active" id="equipe">
+                <div class="team-grid">
+                    <div class="team-card">
+                        <img src="https://ui-avatars.com/api/?name=Diego+M.&background=111&color=D4AF37&size=200" alt="Barbeiro">
+                        <h3>Diego M.</h3>
+                        <p>Especialista em Fade</p>
+                    </div>
+                    <div class="team-card">
+                        <img src="https://ui-avatars.com/api/?name=Lucas+F.&background=111&color=D4AF37&size=200" alt="Barbeiro">
+                        <h3>Lucas F.</h3>
+                        <p>Barba Terapia</p>
+                    </div>
+                    <div class="team-card">
+                        <img src="https://ui-avatars.com/api/?name=Pedro+H.&background=111&color=D4AF37&size=200" alt="Barbeiro">
+                        <h3>Pedro H.</h3>
+                        <p>Colorimetria e Freestyle</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Barbearia -->
+            <div class="gallery-panel" id="barbearia">
+                <div class="photo-grid">
+                    <div class="photo-item"><img src="assets/hero_bg_1774482173766.png" alt="Barbearia Interior"></div>
+                </div>
+            </div>
+
+            <!-- Trabalho -->
+            <div class="gallery-panel" id="trabalho">
+                <div class="photo-grid">
+                    <div class="photo-item"><img src="assets/service_haircut_1774482211317.png" alt="Corte"></div>
+                    <div class="photo-item"><img src="assets/service_beard_1774482237361.png" alt="Barba"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <h2 class="section-title hidden">O Que Dizem Nossos <span class="gold-text">Clientes</span></h2>
+        <div class="reviews-container">
+            <div class="review-card hidden">
+                <i class='bx bxs-quote-alt-left quote-icon'></i>
+                <p>"Melhor fade da cidade, sem dúvidas. O ambiente é sensacional, cerveja gelada e resenha garantida. O trampo dos caras é fino."</p>
+                <div class="client-info">
+                    <img src="https://ui-avatars.com/api/?name=Rafael+Silva&background=D4AF37&color=000" alt="Cliente">
+                    <div>
+                        <h4>Rafael Silva</h4>
+                        <div class="stars">
+                            <i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card hidden">
+                <i class='bx bxs-quote-alt-left quote-icon'></i>
+                <p>"Atendimento nota 10. Fiz a barba terapia e saí me sentindo perfeitamente renovado. Recomendo pra todo mundo que quer um cuidado VIP."</p>
+                <div class="client-info">
+                    <img src="https://ui-avatars.com/api/?name=Marcos+V.&background=D4AF37&color=000" alt="Cliente">
+                    <div>
+                        <h4>Marcos Vinícius</h4>
+                        <div class="stars">
+                            <i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card hidden">
+                <i class='bx bxs-quote-alt-left quote-icon'></i>
+                <p>"Estrutura absurda, equipamentos gringos e barbeiros que entendem do que tão fazendo. Não troco de barbearia nunca mais."</p>
+                <div class="client-info">
+                    <img src="https://ui-avatars.com/api/?name=Tiago+B.&background=D4AF37&color=000" alt="Cliente">
+                    <div>
+                        <h4>Tiago Batista</h4>
+                        <div class="stars">
+                            <i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section id="contact" class="contact">
+        <h2 class="section-title hidden">Onde <span class="gold-text">Estamos</span></h2>
+        <div class="contact-container hidden">
+            <div class="contact-info">
+                <div class="info-card">
+                    <i class='bx bx-map'></i>
+                    <h3>Endereço</h3>
+                    <p>Rua da Cultura Street, 123<br>Centro, São Paulo</p>
+                </div>
+                <div class="info-card">
+                    <i class='bx bx-time-five'></i>
+                    <h3>Horário</h3>
+                    <p>Seg a Sex: 09:00 - 20:00<br>Sábados: 08:00 - 18:00</p>
+                </div>
+                <div class="info-card">
+                    <i class='bx bxl-whatsapp'></i>
+                    <h3>Contato</h3>
+                    <p>(11) 99999-9999</p>
+                    <!-- WhatsApp API link -->
+                    <a href="https://wa.me/5511999999999?text=Opa!%20Quero%20agendar%20um%20horário%20na%20Barbearia." target="_blank" class="wpp-link">Chamar no Whats</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="gold-text">BARBE</span>ARIA
+            </div>
+            <div class="social-icons">
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+                <a href="#"><i class='bx bxl-tiktok'></i></a>
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+            </div>
+            <p>&copy; 2026 Barbearia. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/5511999999999?text=Opa!%20Quero%20agendar%20um%20horário%20na%20Barbearia." target="_blank" class="floating-wpp-btn pulse-glow">
+        <i class='bx bxl-whatsapp'></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

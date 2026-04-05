@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerador de Banner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=swap" rel="stylesheet">
+    <style>
+        body { background: #111; color: #fff; font-family: sans-serif; text-align: center; padding: 50px; }
+        canvas { border: 2px solid #D4AF37; margin-bottom: 20px; max-width: 100%; }
+        button { background: #D4AF37; color: #000; border: none; padding: 15px 30px; font-size: 1.2rem; font-weight: bold; cursor: pointer; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Gerador do Banner de Compartilhamento</h1>
+    <p>Aguarde enquanto desenhamos o seu banner perfeito...</p>
+    
+    <canvas id="banner" width="1200" height="630"></canvas>
+    <br>
+    <button id="downloadBtn" style="display:none;">Baixar banner.png</button>
+
+    <script>
+        // Aguarda a fonte carregar antes de desenhar
+        document.fonts.ready.then(function() {
+            const canvas = document.getElementById('banner');
+            const ctx = canvas.getContext('2d');
+
+            // Carrega a imagem de fundo real
+            const img = new Image();
+            img.crossOrigin = "anonymous"; // Necessário para baixar canvas com imagem externa
+            img.src = "https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=1200&h=630&auto=format&fit=crop";
+            
+            img.onload = function() {
+                // Desenha a imagem ocupando todo o canvas
+                ctx.drawImage(img, 0, 0, 1200, 630);
+
+                // Aplica um filtro escuro para o texto ler melhor
+                ctx.fillStyle = "rgba(0, 0, 0, 0.4)";
+                ctx.fillRect(0, 0, 1200, 630);
+
+                // Borda dourada
+                ctx.strokeStyle = '#D4AF37';
+                ctx.lineWidth = 15;
+                ctx.strokeRect(30, 30, 1140, 570);
+
+                // Texto BARBEARIA
+                ctx.font = '900 130px Montserrat';
+                ctx.fillStyle = '#D4AF37'; // Dourado
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                
+                // Sombra no texto
+                ctx.shadowColor = 'rgba(0, 0, 0, 0.8)';
+                ctx.shadowBlur = 20;
+                ctx.shadowOffsetX = 5;
+                ctx.shadowOffsetY = 5;
+
+                ctx.fillText('BARBEARIA', 600, 315);
+
+                // Prepara o download
+                const dataURL = canvas.toDataURL('image/png');
+                const btn = document.getElementById('downloadBtn');
+                btn.style.display = 'inline-block';
+                
+                btn.onclick = function() {
+                    const link = document.createElement('a');
+                    link.download = 'banner.png';
+                    link.href = dataURL;
+                    link.click();
+                };
+
+                // Baixa automaticamente (Aviso: alguns browsers bloqueiam automático com imagens cross-origin)
+                // btn.click();
+                
+                document.querySelector('p').innerText = "Banner fotorrealista desenhado! Clique no botão abaixo para baixar.";
+            };
+
+            img.onerror = function() {
+                document.querySelector('p').innerText = "Erro ao carregar a imagem de fundo. Tente abrir o arquivo novamente.";
+            };
+        });
+    </script>
+</body>
+</html>
